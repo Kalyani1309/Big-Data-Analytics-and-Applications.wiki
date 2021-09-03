@@ -1,5 +1,12 @@
 # Spark Programming
 
+## Contents
+* [Description](https://github.com/Kalyani1309/Big-Data-Analytics-and-Applications/wiki/ICP2#description)
+* [Objective](https://github.com/Kalyani1309/Big-Data-Analytics-and-Applications/wiki/ICP2#objective)
+* [Video](https://github.com/Kalyani1309/Big-Data-Analytics-and-Applications/wiki/ICP2#video-link-icp-2-video)
+* [Explanation](https://github.com/Kalyani1309/Big-Data-Analytics-and-Applications/wiki/ICP2#explanation)
+* [Conclusion](https://github.com/Kalyani1309/Big-Data-Analytics-and-Applications/wiki/ICP2#conclusion)
+
 ## Description: 
 ICP-2 is about Spark Integration with Google Colab and creation of a well commented Spark program and outputting the correct results and writing it to output file. 
 
@@ -46,7 +53,8 @@ ICP Requirements:
 
 ## Conclusion
 * ### Lessons learned: 
-* Learnt about basic Spark Programming like reda the data and process to create a certain output
+* Learnt about basic Spark Programming like read the data and process to create a certain output
+* Learnt about the model creation from use case
 
 * ### Challenges faced:
 * flatMap(), reduceByKey(), map(), sortByKey() functions slightly differ from each other. It was interesting to learn about these.
