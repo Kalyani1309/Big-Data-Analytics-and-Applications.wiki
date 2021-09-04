@@ -25,7 +25,7 @@ ICP Requirements:
 * Spark Integration with Colab (or IDE that you are using) (50 points)
 * Creating a well commented Spark program and outputting the correct results and writing it to output file. (40 points) 3.Code quality, Pdf Report quality, video explanation (10 points)
 
-## Video link: [ICP-2 Video]()
+## Video link: [ICP-2 Video](https://youtu.be/iB4hjerz-Fc)
 
 ## Explanation:
 * Download and install findspark, java, pyspark on Google Colab
