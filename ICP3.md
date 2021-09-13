@@ -1,9 +1,9 @@
 # Contents
 * [Introduction](https://github.com/Kalyani1309/Big-Data-Analytics-and-Applications/wiki/ICP3#introduction)
 * [Natural Language Processing ( NLP )](https://github.com/Kalyani1309/Big-Data-Analytics-and-Applications/wiki/ICP3#natural-language-processing--nlp-)
-1. [Data Pre-Processing](https://github.com/Kalyani1309/Big-Data-Analytics-and-Applications/wiki/ICP3/_edit#3-build-a-ml-model)
-2. [Data Visualization and analysis](https://github.com/Kalyani1309/Big-Data-Analytics-and-Applications/wiki/ICP3/_edit#3-build-a-ml-model)
-3. [Build a ML Model](https://github.com/Kalyani1309/Big-Data-Analytics-and-Applications/wiki/ICP3/_edit#3-build-a-ml-model)
+1. [Data Pre-Processing](https://github.com/Kalyani1309/Big-Data-Analytics-and-Applications/wiki/ICP3#1-data-pre-processing)
+2. [Data Visualization and analysis](https://github.com/Kalyani1309/Big-Data-Analytics-and-Applications/wiki/ICP3#2-data-visualization-and-analysis)
+3. [Build a ML Model](https://github.com/Kalyani1309/Big-Data-Analytics-and-Applications/wiki/ICP3#3-build-a-ml-model)
 * [Video](https://github.com/Kalyani1309/Big-Data-Analytics-and-Applications/wiki/ICP3#video-link-icp-3-video)
 * [Conclusion](https://github.com/Kalyani1309/Big-Data-Analytics-and-Applications/wiki/ICP3#conclusion)
 
