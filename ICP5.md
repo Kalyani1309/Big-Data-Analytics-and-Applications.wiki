@@ -1,7 +1,7 @@
 # Contents
 
-* [Introduction](https://github.com/Kalyani1309/Big-Data-Analytics-and-Applications/wiki/ICP5#introduction)
-* [Deep Learning](https://github.com/Kalyani1309/Big-Data-Analytics-and-Applications/wiki/ICP5#deep-learning)
+* [Description](https://github.com/Kalyani1309/Big-Data-Analytics-and-Applications/wiki/ICP5#description)
+* [Detailed Steps Explanation](https://github.com/Kalyani1309/Big-Data-Analytics-and-Applications/wiki/ICP5#detailed-steps-explanation)
 * [Video](https://github.com/Kalyani1309/Big-Data-Analytics-and-Applications/wiki/ICP5#video-link-icp-4-video)
 * [Conclusion](https://github.com/Kalyani1309/Big-Data-Analytics-and-Applications/wiki/ICP5#conclusion)
 
